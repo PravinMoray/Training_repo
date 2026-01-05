@@ -1,0 +1,25 @@
+/**
+ * 
+ */
+package com.demo.java17;
+
+import java.util.stream.Stream;
+
+/**
+ * 
+ */
+public class Stream_demo {
+
+	/**
+	 * @param args
+	 */
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		Stream<String> emptyStream = Stream.empty();
+        System.out.println("Number of elements in the stream: " + emptyStream.count());
+    
+
+	}
+
+}

@@ -1,0 +1,63 @@
+/**
+ * 
+ */
+package Assignments;
+
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
+
+/**
+ * 
+ */
+public class CustomerOps {
+
+	/**
+	 * @param args
+	 */
+	
+	static List<Customer> customerList=Arrays.asList(new Customer("Pravin", 1), new Customer("Amit",2));
+	
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+	
+	static void createCustomer(String name, int id) {
+		customerList.add(new Customer(name,id));
+	}
+	
+	static void updateCustomer(String name, String newName) {
+		
+		Iterator<Customer> iterator = customerList.iterator();
+		
+		while(iterator.hasNext()) {
+			Customer c = iterator.next();
+			if(c.getName().equals(name)) {
+				customerList.add(new Customer(newName,c.getCustomerId()));
+				iterator.remove();
+			}
+			
+		}
+	}
+	
+	static void deleteCustomer(String name) {
+		
+		Iterator<Customer> iterator = customerList.iterator();
+		
+		while(iterator.hasNext()) {
+			Customer c = iterator.next();
+			if(c.getName().equals(name))
+				iterator.remove();
+			
+		}
+	}
+	
+	static void customerList() {
+
+		System.out.println("Customer list:");
+		for(Customer c: customerList){
+			System.out.println(c);
+	}
+
+}

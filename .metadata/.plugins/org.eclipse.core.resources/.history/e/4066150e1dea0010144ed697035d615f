@@ -1,0 +1,72 @@
+/**
+ * 
+ */
+package Assignments;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
+import java.util.stream.Collectors;
+
+/**
+ * 
+ */
+public class MainApplication {
+
+	static List<Customer> customerList =
+	        new ArrayList<>(Arrays.asList(
+	                new Customer("Pravin", 1),
+	                new Customer("Amit", 2)
+	        ));
+	
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		System.out.println("Customer operations using stream/ lambda");
+		customerList();
+		createCustomer("Manoj", 12);
+		customerList();
+		updateCustomer("Amit", "AmitKumar");
+		customerList();
+		deleteCustomer("Pravin");
+		customerList();
+
+	}
+	
+	static void createCustomer(String name, int id) {
+		customerList.add(new Customer(name,id));
+	}
+	
+	static void updateCustomer(String name, String newName) {
+		
+		customerList.stream().filter(c -> c.getName().equals(newName)).collect(Collectors.toList()));
+		
+		System.out.println(
+				name+" is update as :-->"+newName); 
+		 	
+			
+		  }
+	}
+	
+	static void deleteCustomer(String name) {
+		
+		Iterator<Customer> iterator = customerList.iterator();
+		
+		while(iterator.hasNext()) {
+			Customer c = iterator.next();
+			if(c.getName().equals(name))
+				iterator.remove();
+			
+		}
+	}
+	
+	static void customerList() {
+
+		System.out.println("Customer list:");
+		for(Customer c: customerList)
+			System.out.println(c.getName());
+	}
+
+
+}

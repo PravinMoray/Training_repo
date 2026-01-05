@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.demo.java17.foreach_demo&apos; to &apos;Foreach_demo&apos;&#x0A;- Original project: &apos;demo_java17_api&apos;&#x0A;- Original element: &apos;com.demo.java17.foreach_demo&apos;&#x0A;- Renamed element: &apos;com.demo.java17.Foreach_demo&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;foreach_demo&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.demo.java17{foreach_demo.java[foreach_demo" matchStrategy="1" name="Foreach_demo" qualified="false" references="true" similarDeclarations="false" stamp="1767598089603" textual="false" version="1.0"/>
+</session>
