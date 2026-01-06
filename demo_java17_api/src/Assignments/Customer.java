@@ -1,7 +1,7 @@
 /**
  * 
  */
-package Assignments;
+package assignments;
 
 /**
  * 
